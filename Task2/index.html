@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device--width, initial-scale=1.0">
+    <title>Chat App</title>
+    <!-- Link to Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-left">
+                <!-- Back Arrow Icon -->
+                <i class="icon fas fa-arrow-left"></i>
+                <div class="profile-pic"></div>
+                <div class="chat-info">
+                    <h1>Chat Bot</h1>
+                    <p class="status-online">Online</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <!-- Video Icon -->
+                <i class="icon fas fa-video"></i>
+                <!-- Call Icon -->
+                <i class="icon fas fa-phone"></i>
+                <!-- Menu Icon -->
+                <i class="icon fas fa-ellipsis-v"></i>
+            </div>
+        </header>
+
+        <!-- Where messages will be displayed -->
+        <div class="chat-box" id="chat-box">
+            <!-- Example of a bot message -->
+            <div class="message bot-message">
+                <p>Hello! How can I help you today?</p>
+            </div>
+             <!-- Example of a user message -->
+            <div class="message user-message">
+                <p>Hi, I have a question!</p>
+            </div>
+        </div>
+
+        <!-- Form for sending a new message -->
+        <footer class="chat-footer">
+            <form id="message-form" class="message-form">
+                <input type="text" id="message-input" placeholder="Type your message..." autocomplete="off">
+                <button type="submit">Send</button>
+            </form>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
